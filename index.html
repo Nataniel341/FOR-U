@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Nieoficjalna strefa fanów Young Multiego. Złap gwiazdy, sprawdź wersy i odpowiedz na dwa pytania od Nataniela.">
+  <title>Young Multi — Strefa fana</title>
+  <link rel="icon" type="image/svg+xml" href="assets/ym.svg">
+  <link rel="preload" as="image" href="assets/hero.webp">
+  <link rel="preload" as="font" href="assets/Inter_700Bold.woff" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="symbol-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="pad" viewBox="0 0 24 24">
+      <path d="M8 5h8c3 0 4.1 2.8 4.7 5.8l1.2 5.7c.5 2.7-2.1 4-3.8 2.3L15.3 16H8.7l-2.8 2.8c-1.7 1.7-4.3.4-3.8-2.3l1.2-5.7C3.9 7.8 5 5 8 5Z"/>
+      <path d="M6 10.6h4m-2-2v4m7-1.1h.05m2.35-2.4h.05" />
+    </symbol>
+    <symbol id="lyrics" viewBox="0 0 24 24">
+      <path d="M4 5h11M4 10h8M4 15h5m8.5 2.8V8l3.5 1.5"/>
+      <ellipse cx="14.5" cy="18" rx="3" ry="2.5"/>
+    </symbol>
+    <symbol id="music" viewBox="0 0 24 24">
+      <path d="M9 17.5V6l12-3v12M9 10l12-3"/>
+      <ellipse cx="6" cy="18" rx="3" ry="2.6"/><ellipse cx="18" cy="15.3" rx="3" ry="2.6"/>
+    </symbol>
+    <symbol id="chat" viewBox="0 0 24 24">
+      <path d="M20.9 11c0 5-4.1 8.6-9 8.6-1.6 0-2.5-.2-3.8-.7l-5.2 1.9 1.6-5a8.6 8.6 0 0 1-1.4-4.7c0-4.7 3.9-8.5 8.9-8.5s8.9 3.7 8.9 8.4Z"/>
+      <path d="M9.8 8.8a2.3 2.3 0 1 1 3.3 2.1c-1.1.5-1.1 1-1.1 1.4m0 3h.01"/>
+    </symbol>
+    <symbol id="youtube" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" stroke="none" d="M22.98 6.36A3.02 3.02 0 0 0 20.86 4.2C19 3.7 12 3.7 12 3.7s-7 0-8.86.5A3.02 3.02 0 0 0 1 6.36C.5 8.24.5 12 .5 12s0 3.76.5 5.64a3.02 3.02 0 0 0 2.14 2.16c1.86.5 8.86.5 8.86.5s7 0 8.86-.5a3.02 3.02 0 0 0 2.12-2.16c.52-1.88.52-5.64.52-5.64s0-3.76-.52-5.64ZM9.7 15.6V8.4L16 12Z"/>
+    </symbol>
+    <symbol id="instagram" viewBox="0 0 24 24">
+      <rect x="2.4" y="2.4" width="19.2" height="19.2" rx="5.6"/><circle cx="12" cy="12" r="4.65"/>
+      <circle cx="17.8" cy="6.3" r="1.25" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="spotify" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 .7a11.3 11.3 0 1 0 0 22.6A11.3 11.3 0 1 0 12 .7ZM5.45 7.05c4.27-1.3 10.2-.99 14.06 1.29 1.2.69.15 2.54-1.06 1.84-3.26-1.95-8.57-2.34-12.4-1.1-1.37.38-1.96-1.62-.6-2.03Zm.8 4.01c3.96-1.19 8.45-.67 11.78 1.35 1.02.61.09 2.15-.91 1.5-2.91-1.75-6.92-2.19-10.36-1.17-1.13.34-1.66-1.35-.51-1.68Zm.73 3.82c3.49-.83 6.83-.51 9.55 1.13.84.54.09 1.76-.76 1.24-2.3-1.41-5.22-1.71-8.47-.95-.94.24-1.27-1.18-.32-1.42Z"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 60 60">
+      <path d="m30 3 6.55 19 20.3.55-16.1 12.35 5.9 20L30 43.1 13.35 54.9l5.9-20L3.15 22.55 23.45 22Z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="cross" viewBox="0 0 60 60"><path d="m12 13 37 34m-35 2L47 10" stroke-width="9"/></symbol>
+    <symbol id="cup" viewBox="0 0 24 24">
+      <path d="M6 3h12v5c0 6-3 8-6 8s-6-2-6-8Zm0 2H2c0 4 1 7 5 7m11-7h4c0 4-1 7-5 7m-5 4v5m-4 0h8"/>
+    </symbol>
+    <symbol id="again" viewBox="0 0 24 24">
+      <path d="M3 9a9.3 9.3 0 1 1 .6 7M3 3v6h6"/>
+    </symbol>
+    <symbol id="bolt" viewBox="0 0 24 24"><path d="M13.8 2 4 14h7l-1 8 10-12h-7Z"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24">
+      <path d="M12 20.8 3.7 13a5.8 5.8 0 1 1 8.3-8 5.8 5.8 0 1 1 8.3 8Z"/>
+    </symbol>
+  </svg>
+
+  <a href="#content" class="skip">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="#start" aria-label="Young Multi, strona główna">
+        <img src="assets/ym.svg" width="66" height="44" alt="YM">
+        <span>Fanzone</span>
+      </a>
+      <nav class="tabs" aria-label="Główne zakładki">
+        <a href="#start" aria-current="page">Start</a>
+        <a href="#gra">Gra</a>
+        <a href="#teksty">Teksty</a>
+        <a href="#pytania">Pytania</a>
+      </nav>
+      <div class="socials" aria-label="Profile Young Multiego">
+        <a href="https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI" target="_blank" rel="noopener noreferrer" aria-label="Spotify Young Multiego"><svg class="icon"><use href="#spotify"/></svg></a>
+        <a href="https://www.youtube.com/@YoungMulti" target="_blank" rel="noopener noreferrer" aria-label="YouTube Young Multiego"><svg class="icon"><use href="#youtube"/></svg></a>
+        <a href="https://www.instagram.com/youngmulti/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Young Multiego"><svg class="icon"><use href="#instagram"/></svg></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <section id="start" class="page" aria-label="Start">
+      <div class="hero">
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span> Nieoficjalna strefa fana</p>
+            <h1><img class="wordmark" src="assets/word.webp" width="1610" height="977" alt="Young Multi" fetchpriority="high"></h1>
+            <div class="actions">
+              <a class="button primary" href="#gra"><svg class="icon"><use href="#pad"/></svg>Zagraj teraz</a>
+              <a class="button outline" href="#teksty"><svg class="icon"><use href="#lyrics"/></svg>Zobacz teksty</a>
+            </div>
+          </div>
+        </div>
+        <div class="tear" aria-hidden="true"></div>
+      </div>
+      <nav class="wrap shortcuts" aria-label="Strefa fana">
+        <a href="#gra" class="tile game-art">
+          <svg class="icon"><use href="#pad"/></svg>
+          <strong>Gra</strong>
+          <span>Łap gwiazdy</span>
+        </a>
+        <a href="#teksty" class="tile record-art">
+          <svg class="icon"><use href="#music"/></svg>
+          <strong>Teksty</strong>
+          <span>Wersy Multiego</span>
+        </a>
+        <a href="#pytania" class="tile smile-art">
+          <svg class="icon"><use href="#chat"/></svg>
+          <strong>Pytania</strong>
+          <span>Od Nataniela</span>
+        </a>
+      </nav>
+      <noscript>Włącz JavaScript, żeby zagrać, otworzyć teksty i odpowiedzieć na pytania.</noscript>
+    </section>
+
+    <section class="page inner-page" id="gra" aria-labelledby="game-title" hidden>
+      <div class="wrap game-layout">
+        <div class="game-info">
+          <p class="eyebrow accent"><svg class="icon"><use href="#pad"/></svg>Minigra</p>
+          <h1 class="display" id="game-title">Łap <em>gwiazdy</em></h1>
+          <p class="intro">Masz 20 sekund. Gwiazda daje 10 pkt, a czerwony iks zabiera 10. Co 5 trafień z rzędu mnożnik rośnie aż do ×4.</p>
+          <div class="best-line"><svg class="icon"><use href="#cup"/></svg>Rekord <b id="high-score">0</b></div>
+          <p class="controls-hint">Graj myszką, dotykiem lub klawiszami 1–9. Spacja wstrzymuje grę.</p>
+        </div>
+        <div class="game-machine" id="machine">
+          <div class="scoreline">
+            <div><span>Czas</span><strong id="clock">20,0 s</strong></div>
+            <div><span>Wynik</span><strong id="score">0</strong></div>
+            <div><span>Mnożnik</span><strong id="multiplier">×1</strong></div>
+            <button type="button" class="pause" id="pause" aria-label="Pauza" title="Pauza (spacja)" disabled>
+              <svg class="icon" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></svg>
+            </button>
+          </div>
+          <div class="progress"><div id="timebar"></div></div>
+          <div class="playfield">
+            <div id="pads" aria-label="Pola gry"></div>
+            <div class="game-overlay" id="overlay">
+              <svg class="big-star icon" viewBox="0 0 90 84" aria-hidden="true"><path stroke-width="4" d="M7 32 84 21 21 74 47 5 72 76 8 30Z"/><path d="m3 32 84-10L17 78 46 2 76 82 8 29"/></svg>
+              <h2 id="game-message">Gotowy?</h2>
+              <p id="game-detail" aria-live="polite">Dotknij gwiazdy, gdy się pojawi.</p>
+              <button type="button" class="button primary" id="play">Zacznij grę</button>
+              <button type="button" class="text-button" id="restart" hidden>Zacznij od nowa</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page inner-page" id="teksty" aria-labelledby="lyrics-title" hidden>
+      <div class="wrap songs-layout">
+        <div class="songs-sidebar">
+          <p class="eyebrow accent"><svg class="icon"><use href="#music"/></svg>Wersy Multiego</p>
+          <h1 class="display" id="lyrics-title">Teksty</h1>
+          <div id="tracklist" class="tracklist" role="group" aria-label="Wybierz utwór"></div>
+        </div>
+        <article class="sleeve" aria-live="polite" aria-atomic="true">
+          <div class="vinyl" aria-hidden="true"></div>
+          <div class="sleeve-body">
+            <div class="record-label">Fragment tekstu</div>
+            <h2 id="song-title"></h2>
+            <p id="song-credit"></p>
+            <blockquote id="quote"></blockquote>
+            <div class="actions">
+              <a class="button primary" id="full-text" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#lyrics"/></svg>Pełny tekst</a>
+              <a class="button outline" id="video" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#youtube"/></svg>YouTube</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="page inner-page" id="pytania" aria-labelledby="quiz-title" hidden>
+      <div class="wrap quiz-layout">
+        <div class="quiz-art" aria-hidden="true"></div>
+        <div class="quiz-content">
+          <p class="eyebrow accent"><svg class="icon"><use href="#chat"/></svg>Pytania od Nataniela</p>
+          <div class="steps" aria-hidden="true"><i></i><i></i></div>
+          <p id="question-number">Pytanie 1 z 2</p>
+          <h1 id="quiz-title" tabindex="-1">Czy jestem fajny jednak?</h1>
+          <div class="answer-row" id="first-answers">
+            <button type="button" class="button primary"><svg class="icon"><use href="#bolt"/></svg>Tak</button>
+            <button type="button" class="button outline"><svg class="icon"><use href="#heart"/></svg>Tak</button>
+          </div>
+          <div class="answer-row" id="last-answers" hidden>
+            <button type="button" class="button primary" id="yes"><svg class="icon"><use href="#heart"/></svg>Tak</button>
+            <div id="escape-zone">
+              <button type="button" class="button outline" id="no">Nie</button>
+            </div>
+          </div>
+          <p class="joke" id="joke" role="status"></p>
+          <button type="button" id="repeat" class="button primary" hidden><svg class="icon"><use href="#again"/></svg>Jeszcze raz</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <p>Projekt <b>Nataniel</b></p>
+      <span class="footer-divider" aria-hidden="true"></span>
+      <p>Fanpage Young Multiego · Grafika AI</p>
+    </div>
+  </footer>
+</body>
+</html>
